@@ -9,7 +9,7 @@ Created by **Lin Hong**, email: eelinhong@ust.hk
 Underwater salient object detection (USOD) has attracted increasing attention for underwater visual scene understanding and vision-guided robotic applications. However, existing USOD methods still struggle with underwater image degradations, which often lead to inaccurate object localization, fragmented salient regions, and coarse boundary prediction. To address these challenges, this paper proposes DISC-Net, a novel RGB-based USOD method based on discrepancy-informed structural coordination. 
 The [trained model](https://pan.baidu.com/s/1XrjVo-3aIjtz1we7VyYhsw?pwd=USOD) (Baidu Netdisk, fetch code: USOD) or [Google Drive version](https://drive.google.com/file/d/1SMGjuNXauvSFUt9BW4tg6rtq0ZBsbTKm/view?usp=sharing) can be downloaded.
 
-![DSS-USOD Framework](framework7.png)
+![DSS-USOD Framework](qualitative_compare2.png)
 
 ### Requirements
 - Python 3.11
