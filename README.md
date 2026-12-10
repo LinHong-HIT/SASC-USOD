@@ -36,7 +36,7 @@ We retrained 40 SOTA methods in the fields of SOD and USOD. Here is the qualitat
 ![Qualitative Evaluation](qualitative_compare2.png)
 
 ### Available Resources
-1. **Predicted saliency maps of SASC-USOD**  
+1. **Predicted saliency maps of DISC-Net**  
    Baidu Netdisk: [Link](https://pan.baidu.com/s/1ighRFyIl1ci-BAeVBCk4Ng?pwd=USOD) | Fetch code: USOD  
    Google Drive: [Link](https://drive.google.com/file/d/1-XTSrWKnb4Yg2ysFrr4asPQFWbsK0AW6/view?usp=sharing)
 
