@@ -1,12 +1,12 @@
 # SASC-USOD
-Source code for our paper **[Learning Spatially Adaptive Structural Coordination for Underwater Salient Object Detection](https://arxiv.org/abs/2605.15535)**.
+Source code for our paper **[Discrepancy-Informed Structural Coordination for Underwater Salient Object Detection](https://arxiv.org/abs/2605.15535)**.
 
 Created by **Lin Hong**, email: eelinhong@ust.hk
 
 ---
 
 ## Overview
-Underwater salient object detection (USOD) has attracted increasing attention for underwater visual scene understanding and vision-guided robotic applications. However, existing USOD methods still struggle with underwater image degradations, which often lead to inaccurate object localization, fragmented salient regions, and coarse boundary prediction. To address these challenges, this paper proposes SASC-USOD, a novel RGB-based USOD method based on Spatially Adaptive Structural Coordination. 
+Underwater salient object detection (USOD) has attracted increasing attention for underwater visual scene understanding and vision-guided robotic applications. However, existing USOD methods still struggle with underwater image degradations, which often lead to inaccurate object localization, fragmented salient regions, and coarse boundary prediction. To address these challenges, this paper proposes DISC-Net, a novel RGB-based USOD method based on discrepancy-informed structural coordination. 
 The [trained model](https://pan.baidu.com/s/1XrjVo-3aIjtz1we7VyYhsw?pwd=USOD) (Baidu Netdisk, fetch code: USOD) or [Google Drive version](https://drive.google.com/file/d/1SMGjuNXauvSFUt9BW4tg6rtq0ZBsbTKm/view?usp=sharing) can be downloaded.
 
 ![DSS-USOD Framework](framework7.png)
@@ -61,7 +61,7 @@ If you think our work is helpful, please cite:
 
 ```bibtex
 @misc{hong2026learningdynamicstructuralspecialization,
-      title={Learning Spatially Adaptive Structural Coordination for Underwater Salient Object Detection}, 
+      title={Discrepancy-Informed Structural Coordination for Underwater Salient Object Detection}, 
       author={Lin Hong and Chenhui Wang and Linan Deng and Yuning Cui and Yu Zhang and Xin Wang and Bojian Zhang and Xingchen Yang and Fumin Zhang},
       year={2026},
       eprint={2605.15535},
