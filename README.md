@@ -1,4 +1,4 @@
-# SASC-USOD
+# DISC-Net
 Source code for our paper **[Discrepancy-Informed Structural Coordination for Underwater Salient Object Detection](https://arxiv.org/abs/2605.15535)**.
 
 Created by **Lin Hong**, email: eelinhong@ust.hk
